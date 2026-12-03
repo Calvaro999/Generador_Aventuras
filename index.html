@@ -20,6 +20,15 @@
       <h2 id="titulo-salida" class="sr-only">Frase generada</h2>
       <p id="resultado" class="resultado" aria-live="polite"></p>
       <div class="acciones">
+        <div class="control-tematica">
+          <label for="select-tematica" class="etiqueta-control">Temática</label>
+          <select id="select-tematica" class="selector">
+            <option value="taller">Taller (Retos 1 y 2)</option>
+            <option value="errores">Mensajes de error absurdos</option>
+            <option value="meteorologia">Partes meteorológicos</option>
+            <option value="versos">Versos</option>
+          </select>
+        </div>
         <button id="btn-generar" type="button" class="boton-primario">
           Generar frase
         </button>
