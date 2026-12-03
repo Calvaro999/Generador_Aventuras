@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Generador con Aventura.js</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="contenedor">
+    <header class="cabecera">
+      <span class="etiqueta">Gramáticas Libres de Contexto</span>
+      <h1>Generador con Aventura.js</h1>
+      <p class="subtitulo">
+        Generador automático de frases mediante reglas y elecciones aleatorias.
+      </p>
+    </header>
+
+    <section class="panel" aria-labelledby="titulo-salida">
+      <h2 id="titulo-salida" class="sr-only">Frase generada</h2>
+      <p id="resultado" class="resultado" aria-live="polite"></p>
+      <div class="acciones">
+        <button id="btn-generar" type="button" class="boton-primario">
+          Generar frase
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <!-- Carga primero Aventura.js y después tu gramática -->
+  <script src="aventura.js"></script>
+  <script src="gramatica.js"></script>
+</body>
+</html>
